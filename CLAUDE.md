@@ -107,12 +107,13 @@ index.ts → ✅ hecho, interfaces TypeScript (Project, ExperienceItem, etc.)
 - `types/index.ts` — interfaces: Project, ExperienceItem, TechCategory, NavItem, LabExperiment, SocialLink
 
 ### En progreso
-- Página Home (`src/app/page.tsx`) — aún no iniciada. Debe tener 5 secciones:
+- Página Home (`src/app/page.tsx`) — aún no iniciada. Debe tener 6 secciones:
   1. Hero (badge + título + descripción + 2 CTAs + elemento geométrico animado)
   2. Selected Work (3 proyectos featured desde `data/projects.ts`)
-  3. Experience (timeline desde `data/experience.ts`)
-  4. Lab Teaser (2 experimentos)
-  5. CTA final ("Let's build something" + links de contacto)
+  3. Approach — "How I work" (4 columnas: número + título + descripción)
+  4. Experience (timeline desde `data/experience.ts`)
+  5. Lab Teaser (2 experimentos)
+  6. CTA final ("Let's build something" + links de contacto)
 
 ### Pendiente
 - Páginas: `/about`, `/work`, `/work/[slug]`, `/lab`, `/contact`
@@ -135,3 +136,9 @@ Los archivos HTML originales del diseño (Home_dc.html, About_dc.html, Work_dc.h
 - No crear componentes para elementos que aparecen una sola vez sin necesidad de reutilización
 - No introducir chat con IA, voz, o asistentes conversacionales
 - No tomar decisiones de diseño importantes por cuenta propia cuando el diseño de referencia ya tiene una respuesta — si hay ambigüedad real, preguntar
+
+## Convenciones de commits
+
+- Nunca incluir co-autoría de Claude Code ni trailers tipo "Co-Authored-By: Claude" / "Generated with Claude Code" en los mensajes de commit
+- Los commits deben verse como escritos directamente por el autor del proyecto
+- Después de cada tarea que modifique código, hacer commit siguiendo la convención feat:/fix:/chore:/docs:/refactor:/ci: — pero NUNCA hacer push automáticamente sin           confirmación explícita
